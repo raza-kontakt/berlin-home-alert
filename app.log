@@ -1,0 +1,132 @@
+2025-10-04 15:11:39 - apartment_alert.DesktopNotifier - INFO - [notifier.py:37] - Using plyer for notifications
+2025-10-04 15:11:47 - apartment_alert.DesktopNotifier - ERROR - [notifier.py:238] - Test notification failed: No usable implementation found!
+Traceback (most recent call last):
+  File "/Users/aliraza/Documents/belrin-home-alert/alerts/notifier.py", line 221, in test_notification
+    self.notification_backend.notify(
+  File "/Users/aliraza/Documents/belrin-home-alert/berlin-env/lib/python3.9/site-packages/plyer/facades/notification.py", line 84, in notify
+    self._notify(
+  File "/Users/aliraza/Documents/belrin-home-alert/berlin-env/lib/python3.9/site-packages/plyer/facades/notification.py", line 93, in _notify
+    raise NotImplementedError("No usable implementation found!")
+NotImplementedError: No usable implementation found!
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:44] - ======================================================================
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:45] - Berlin Apartment Alert System Starting
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:46] - ======================================================================
+2025-10-04 15:12:01 - apartment_alert.DesktopNotifier - INFO - [notifier.py:37] - Using plyer for notifications
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:82] - Initialized scraper: immoscout
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:82] - Initialized scraper: wg_gesucht
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:282] - Starting continuous monitoring (checking every 30 minutes)
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:103] - Starting apartment check at 2025-10-04 15:12:01
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:111] - Checking immoscout...
+2025-10-04 15:12:01 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:171] - Starting scrape for immoscout
+2025-10-04 15:12:01 - apartment_alert.ImmoscoutScraper - INFO - [immoscout_scraper.py:68] - Fetching from: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:12:01 - apartment_alert.ImmoscoutScraper - ERROR - [base_scraper.py:105] - Request failed for https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-: 401 Client Error: Unauthorized for url: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:12:01 - apartment_alert.ImmoscoutScraper - WARNING - [immoscout_scraper.py:73] - Failed to fetch listings from ImmobilienScout24
+2025-10-04 15:12:01 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:173] - Found 0 apartments from immoscout
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from immoscout, 0 new
+2025-10-04 15:12:01 - apartment_alert - INFO - [main.py:111] - Checking wg_gesucht...
+2025-10-04 15:12:01 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:171] - Starting scrape for wggesucht
+2025-10-04 15:12:01 - apartment_alert.WgGesuchtScraper - INFO - [wg_gesucht_scraper.py:64] - Fetching from: https://www.wg-gesucht.de/wohnungen-in-Berlin.8.2.1.0.html?rent_types[]=2&rMax=1200&sMin=40
+2025-10-04 15:12:03 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:173] - Found 0 apartments from wggesucht
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from wg_gesucht, 0 new
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:267] - ----------------------------------------------------------------------
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:268] - Check completed at 2025-10-04 15:12:03
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:269] - Total apartments found: 0
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:270] - New apartments: 0
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:271] - Total in database: 0
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:272] - New today: 0
+2025-10-04 15:12:03 - apartment_alert - INFO - [main.py:273] - ----------------------------------------------------------------------
+2025-10-04 15:17:40 - apartment_alert - INFO - [main.py:98] - Shutdown signal received, cleaning up...
+2025-10-04 15:17:40 - apartment_alert - INFO - [main.py:301] - Cleaning up resources...
+2025-10-04 15:17:40 - apartment_alert - INFO - [main.py:316] - Shutdown complete
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:44] - ======================================================================
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:45] - Berlin Apartment Alert System Starting
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:46] - ======================================================================
+2025-10-04 15:17:42 - apartment_alert.DesktopNotifier - INFO - [notifier.py:37] - Using plyer for notifications
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:82] - Initialized scraper: immoscout
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:82] - Initialized scraper: wg_gesucht
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:282] - Starting continuous monitoring (checking every 30 minutes)
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:103] - Starting apartment check at 2025-10-04 15:17:42
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:111] - Checking immoscout...
+2025-10-04 15:17:42 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:171] - Starting scrape for immoscout
+2025-10-04 15:17:42 - apartment_alert.ImmoscoutScraper - INFO - [immoscout_scraper.py:68] - Fetching from: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:17:42 - apartment_alert.ImmoscoutScraper - ERROR - [base_scraper.py:105] - Request failed for https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-: 401 Client Error: Unauthorized for url: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:17:42 - apartment_alert.ImmoscoutScraper - WARNING - [immoscout_scraper.py:73] - Failed to fetch listings from ImmobilienScout24
+2025-10-04 15:17:42 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:173] - Found 0 apartments from immoscout
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from immoscout, 0 new
+2025-10-04 15:17:42 - apartment_alert - INFO - [main.py:111] - Checking wg_gesucht...
+2025-10-04 15:17:42 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:171] - Starting scrape for wggesucht
+2025-10-04 15:17:42 - apartment_alert.WgGesuchtScraper - INFO - [wg_gesucht_scraper.py:64] - Fetching from: https://www.wg-gesucht.de/wohnungen-in-Berlin.8.2.1.0.html?rent_types[]=2&rMax=1200&sMin=40
+2025-10-04 15:17:43 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:173] - Found 0 apartments from wggesucht
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from wg_gesucht, 0 new
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:267] - ----------------------------------------------------------------------
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:268] - Check completed at 2025-10-04 15:17:43
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:269] - Total apartments found: 0
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:270] - New apartments: 0
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:271] - Total in database: 0
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:272] - New today: 0
+2025-10-04 15:17:43 - apartment_alert - INFO - [main.py:273] - ----------------------------------------------------------------------
+2025-10-04 15:19:22 - apartment_alert - INFO - [main.py:98] - Shutdown signal received, cleaning up...
+2025-10-04 15:19:22 - apartment_alert - INFO - [main.py:98] - Shutdown signal received, cleaning up...
+2025-10-04 15:19:22 - apartment_alert - INFO - [main.py:98] - Shutdown signal received, cleaning up...
+2025-10-04 15:19:22 - apartment_alert - INFO - [main.py:98] - Shutdown signal received, cleaning up...
+2025-10-04 15:19:22 - apartment_alert - INFO - [main.py:301] - Cleaning up resources...
+2025-10-04 15:19:22 - apartment_alert - INFO - [main.py:316] - Shutdown complete
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:44] - ======================================================================
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:45] - Berlin Apartment Alert System Starting
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:46] - ======================================================================
+2025-10-04 15:19:26 - apartment_alert.DesktopNotifier - INFO - [notifier.py:37] - Using plyer for notifications
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:82] - Initialized scraper: immoscout
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:82] - Initialized scraper: wg_gesucht
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:277] - Running single check...
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:103] - Starting apartment check at 2025-10-04 15:19:26
+2025-10-04 15:19:26 - apartment_alert - INFO - [main.py:111] - Checking immoscout...
+2025-10-04 15:19:26 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:171] - Starting scrape for immoscout
+2025-10-04 15:19:26 - apartment_alert.ImmoscoutScraper - INFO - [immoscout_scraper.py:68] - Fetching from: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:19:27 - apartment_alert.ImmoscoutScraper - ERROR - [base_scraper.py:105] - Request failed for https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-: 401 Client Error: Unauthorized for url: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:19:27 - apartment_alert.ImmoscoutScraper - WARNING - [immoscout_scraper.py:73] - Failed to fetch listings from ImmobilienScout24
+2025-10-04 15:19:27 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:173] - Found 0 apartments from immoscout
+2025-10-04 15:19:27 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from immoscout, 0 new
+2025-10-04 15:19:27 - apartment_alert - INFO - [main.py:111] - Checking wg_gesucht...
+2025-10-04 15:19:27 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:171] - Starting scrape for wggesucht
+2025-10-04 15:19:27 - apartment_alert.WgGesuchtScraper - INFO - [wg_gesucht_scraper.py:64] - Fetching from: https://www.wg-gesucht.de/wohnungen-in-Berlin.8.2.1.0.html?rent_types[]=2&rMax=1200&sMin=40
+2025-10-04 15:19:28 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:173] - Found 0 apartments from wggesucht
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from wg_gesucht, 0 new
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:267] - ----------------------------------------------------------------------
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:268] - Check completed at 2025-10-04 15:19:28
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:269] - Total apartments found: 0
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:270] - New apartments: 0
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:271] - Total in database: 0
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:272] - New today: 0
+2025-10-04 15:19:28 - apartment_alert - INFO - [main.py:273] - ----------------------------------------------------------------------
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:44] - ======================================================================
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:45] - Berlin Apartment Alert System Starting
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:46] - ======================================================================
+2025-10-04 15:19:35 - apartment_alert.DesktopNotifier - INFO - [notifier.py:37] - Using plyer for notifications
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:82] - Initialized scraper: immoscout
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:82] - Initialized scraper: wg_gesucht
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:282] - Starting continuous monitoring (checking every 30 minutes)
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:103] - Starting apartment check at 2025-10-04 15:19:35
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:111] - Checking immoscout...
+2025-10-04 15:19:35 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:171] - Starting scrape for immoscout
+2025-10-04 15:19:35 - apartment_alert.ImmoscoutScraper - INFO - [immoscout_scraper.py:68] - Fetching from: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:19:35 - apartment_alert.ImmoscoutScraper - ERROR - [base_scraper.py:105] - Request failed for https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-: 401 Client Error: Unauthorized for url: https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-mieten?price=-1200&livingspace=40-&numberofrooms=1-
+2025-10-04 15:19:35 - apartment_alert.ImmoscoutScraper - WARNING - [immoscout_scraper.py:73] - Failed to fetch listings from ImmobilienScout24
+2025-10-04 15:19:35 - apartment_alert.ImmoscoutScraper - INFO - [base_scraper.py:173] - Found 0 apartments from immoscout
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from immoscout, 0 new
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:111] - Checking wg_gesucht...
+2025-10-04 15:19:35 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:171] - Starting scrape for wggesucht
+2025-10-04 15:19:35 - apartment_alert.WgGesuchtScraper - INFO - [wg_gesucht_scraper.py:64] - Fetching from: https://www.wg-gesucht.de/wohnungen-in-Berlin.8.2.1.0.html?rent_types[]=2&rMax=1200&sMin=40
+2025-10-04 15:19:35 - apartment_alert.WgGesuchtScraper - INFO - [base_scraper.py:173] - Found 0 apartments from wggesucht
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:120] - Processed 0 apartments from wg_gesucht, 0 new
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:267] - ----------------------------------------------------------------------
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:268] - Check completed at 2025-10-04 15:19:35
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:269] - Total apartments found: 0
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:270] - New apartments: 0
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:271] - Total in database: 0
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:272] - New today: 0
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:273] - ----------------------------------------------------------------------
+2025-10-04 15:19:35 - apartment_alert - INFO - [main.py:294] - ✓ First check complete. Next check in 30 minutes (at 15:49:35)
+2025-10-04 15:19:55 - apartment_alert - INFO - [main.py:98] - Shutdown signal received, cleaning up...
+2025-10-04 15:19:55 - apartment_alert - INFO - [main.py:98] - Shutdown signal received, cleaning up...
+2025-10-04 15:19:55 - apartment_alert - INFO - [main.py:325] - Cleaning up resources...
+2025-10-04 15:19:55 - apartment_alert - INFO - [main.py:340] - Shutdown complete
